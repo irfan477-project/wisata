@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Big center peak -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M12,4 L22,18 L2,18 Z" />
+    <!-- Left smaller peak -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M7,10 L14,18 L1,18 Z" />
+    <!-- Snowcap on center peak -->
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M12,4 L15,8.2 L13.5,9.5 L12,8 L10.5,9.5 L9,8.2 Z" />
+</vector>

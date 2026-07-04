@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Emerald & Mint Palette in Dark Mode -->
+    <color name="primary">#34D399</color> <!-- Slightly lighter mint/emerald for better dark background contrast -->
+    <color name="primary_dark">#10B981</color>
+    <color name="primary_light">#064E3B</color>
+    <color name="primary_container">#064E3B</color>
+    <color name="on_primary">#061C10</color>
+    <color name="on_primary_container">#ECFDF5</color>
+
+    <!-- Secondary Palette in Dark Mode -->
+    <color name="secondary">#9CA3AF</color>
+    <color name="secondary_container">#374151</color>
+    <color name="on_secondary">#111827</color>
+    
+    <!-- Neutral Colors in Dark Mode (Rich Forest Theme) -->
+    <color name="text_primary">#ECFDF5</color> <!-- Minty white text -->
+    <color name="text_secondary">#A7F3D0</color> <!-- Soft green details -->
+    <color name="background">#061C10</color> <!-- Deep tropical dark green background -->
+    <color name="on_background">#ECFDF5</color> <!-- Minty white text -->
+    <color name="surface">#0B2E1D</color> <!-- Card surface color -->
+    <color name="on_surface">#FFFFFF</color> <!-- Clean white text inside cards -->
+    <color name="on_surface_variant">#A7F3D0</color> <!-- Soft green details -->
+    <color name="outline">#1E6B47</color>
+    
+    <!-- Accent Colors in Dark Mode -->
+    <color name="accent_gold">#FDD835</color>
+    <color name="error">#EF5350</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray_dark">#CBD5E1</color> <!-- Change from dark-grey to light-grey in dark mode! -->
+    <color name="gray_light">#334155</color> <!-- Change from light-grey to dark-grey in dark mode! -->
+
+    <!-- High Contrast Mode Colors (Used dynamically or via state) -->
+    <color name="hc_black">#000000</color>
+    <color name="hc_white">#FFFFFF</color>
+    <color name="hc_yellow">#FFFF00</color>
+
+    <!-- Pastel Category Backgrounds (Premium Theme - Dark Mode) -->
+    <color name="cat_pantai_bg">#11312C</color> <!-- Muted teal/mint -->
+    <color name="cat_gunung_bg">#10323E</color> <!-- Muted cyan/blue -->
+    <color name="cat_museum_bg">#3E3210</color> <!-- Muted orange/beige -->
+    <color name="cat_taman_bg">#10381E</color> <!-- Muted green -->
+    <color name="cat_air_terjun_bg">#102D3E</color> <!-- Muted sky blue -->
+    <color name="cat_camping_bg">#313E10</color> <!-- Muted yellowish green -->
+</resources>

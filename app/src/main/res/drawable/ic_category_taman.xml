@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Big Tree (Right) -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M15,12 C13.5,12 12,11 12,9.5 C12,7.5 14,5 17,5 C20,5 22,7.5 22,9.5 C22,11 20.5,12 19,12 Z" />
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M16,10h2v10h-2z" />
+    <!-- Small Tree (Left) -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M7,14 C5.8,14 4.8,13 4.8,11.8 C4.8,10.2 6.4,8 8.8,8 C11.2,8 12.8,10.2 12.8,11.8 C12.8,13 11.8,14 10.6,14 Z" />
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M8,13h1.5v7H8z" />
+    <!-- Ground line -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M2,20h20v2H2z" />
+</vector>

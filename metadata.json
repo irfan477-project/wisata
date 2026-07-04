@@ -1,0 +1,6 @@
+{
+  "name": "ExploreID - Aplikasi Informasi Wisata",
+  "description": "ExploreID adalah aplikasi informasi wisata Indonesia modern dengan navigasi, kalkulator budget, kompas digital, dan aksesibilitas lengkap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

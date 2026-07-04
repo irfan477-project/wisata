@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Group for centering and safety padding inside the Adaptive Icon Safe Area -->
+    <group>
+        <!-- 1. SQUIRCLE EMBLEM BASE (White Rounded Square matching the logo silhouette) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 40,24 h 28 c 8.8,0 16,7.2 16,16 v 28 c 0,8.8 -7.2,16 -16,16 H 40 c -8.8,0 -16,-7.2 -16,-16 V 40 c 0,-8.8 7.2,-16 16,-16 z" />
+
+        <!-- Clip path to keep all content exactly inside the squircle emblem boundaries -->
+        <clip-path
+            android:pathData="M 40,24 h 28 c 8.8,0 16,7.2 16,16 v 28 c 0,8.8 -7.2,16 -16,16 H 40 c -8.8,0 -16,-7.2 -16,-16 V 40 c 0,-8.8 7.2,-16 16,-16 z" />
+
+        <!-- 2. SKY GRADIENT / AMBIENT GLOW -->
+        <path
+            android:fillColor="#F0FDF4"
+            android:pathData="M 24,24 h 60 v 60 h -60 z" />
+
+        <!-- 3. GOLDEN SUN -->
+        <path
+            android:fillColor="#F59E0B"
+            android:pathData="M 51,18 A 14,14 0 1 1 50.9,18 Z" />
+
+        <!-- 4. WHITE CLOUDS OVER SUN -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.9"
+            android:pathData="M 40,25 c -1.5,0 -2.5,1.2 -2.5,2.5 c 0,0.1 0,0.2 0,0.3 c -0.8,0.2 -1.5,1 -1.5,1.8 c 0,1 0.8,1.8 1.8,1.8 h 6 c 1,0 1.8,-0.8 1.8,-1.8 c 0,-1 -0.8,-1.8 -1.8,-1.8 c 0,-0.1 0,-0.2 0,-0.3 c 0,-1.3 -1,-2.5 -2.5,-2.5 z M 62,28 c -1,0 -1.8,0.8 -1.8,1.8 c 0,0.1 0,0.1 0,0.2 c -0.6,0.1 -1.1,0.7 -1.1,1.3 c 0,0.8 0.6,1.4 1.4,1.4 h 4 c 0.8,0 1.4,-0.6 1.4,-1.4 c 0,-0.8 -0.6,-1.4 -1.4,-1.4 v -0.1 c 0,-1.1 -0.8,-1.8 -1.8,-1.8 z" />
+
+        <!-- 5. VOLCANIC MOUNTAIN (Main Peak) -->
+        <path
+            android:fillColor="#065F46"
+            android:pathData="M 24,56 L 51,30 L 51,56 Z" />
+        <path
+            android:fillColor="#047857"
+            android:pathData="M 51,30 L 84,56 L 51,56 Z" />
+
+        <!-- Mountain Snowcap -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 51,30 L 45,36 L 48,37 L 51,41 Z" />
+        <path
+            android:fillColor="#F3F4F6"
+            android:pathData="M 51,30 L 57,36 L 54,37 L 51,41 Z" />
+
+        <!-- 6. SECONDARY PEAK (Right) -->
+        <path
+            android:fillColor="#064E3B"
+            android:pathData="M 51,56 L 66,38 L 66,56 Z" />
+        <path
+            android:fillColor="#0F766E"
+            android:pathData="M 66,38 L 84,56 L 66,56 Z" />
+
+        <!-- 7. BIRDS IN THE SKY -->
+        <path
+            android:fillColor="#065F46"
+            android:pathData="M 72,21 Q 74,19 76,21 Q 78,19 80,21 L 79,22 Q 77,20 76,22 Q 74,20 73,22 Z M 77,25 Q 78.5,23.5 80,25 Q 81.5,23.5 83,25 L 82,26 Q 80.5,24.5 80,26 Q 78.5,24.5 77.5,26 Z M 75,29 Q 76,28 77,29 Q 78,28 79,29 L 78.5,29.5 Q 77,28.5 77,29.5 Q 76,28.5 75.5,29.5 Z" />
+
+        <!-- 8. COCONUT PALM TREE (Left Side) -->
+        <path
+            android:fillColor="#022C22"
+            android:pathData="M 28,58 Q 32,48 35,42 L 36.2,42.4 Q 33.2,48.4 30.2,58 Z" />
+        <path
+            android:fillColor="#064E3B"
+            android:pathData="M 35,42 Q 28,39 23,43 C 28,44 32,43 35,42 Z M 35,42 Q 29,35 25,37 C 29,39 33,41 35,42 Z M 35,42 Q 34,31 37,32 C 37,36 36,40 35,42 Z M 35,42 Q 41,33 44,35 C 41,39 38,41 35,42 Z M 35,42 Q 43,41 47,45 C 42,45 38,43 35,42 Z" />
+
+        <!-- 9. BALINESE TEMPLE PAGODA (Right Side) -->
+        <path
+            android:fillColor="#022C22"
+            android:pathData="M 71,58 L 81,58 L 80,56 L 72,56 Z M 70,56 L 82,56 L 79,53 L 73,53 Z M 72,53 L 80,53 L 78,50 L 74,50 Z M 73,50 L 79,50 L 77,47 L 75,47 Z M 74,47 L 78,47 L 76.5,44 L 75.5,44 Z M 75.5,44 L 76.5,44 L 76,40 Z" />
+
+        <!-- 10. SANDY BEACH & WATER LAGOON -->
+        <path
+            android:fillColor="#FEF08A"
+            android:pathData="M 24,56 C 34,65 74,65 84,56 C 74,61 34,61 24,56 Z" />
+        <path
+            android:fillColor="#0EA5E9"
+            android:pathData="M 28,58 C 38,66 70,66 80,58 C 70,62 38,62 28,58 Z" />
+
+        <!-- 11. BOTTOM GRASS & TEXT BACKGROUND -->
+        <path
+            android:fillColor="#064E3B"
+            android:pathData="M 24,56 C 34,60 74,60 84,56 L 84,68 C 84,78 78,84 70,84 L 38,84 C 30,84 24,78 24,70 Z" />
+
+        <!-- 12. FOREGROUND CENTERED MAP PIN -->
+        <!-- White outer border -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 54,62 C 48.5,56 45,51 45,46 C 45,41 49,37 54,37 C 59,37 63,41 63,46 C 63,51 59.5,56 54,62 Z" />
+        <!-- Inner green pin -->
+        <path
+            android:fillColor="#10B981"
+            android:pathData="M 54,60.5 C 49.5,55 46.5,50.5 46.5,46 C 46.5,41.8 49.8,38.5 54,38.5 C 58.2,38.5 61.5,41.8 61.5,46 C 61.5,50.5 58.5,55 54,60.5 Z" />
+        <!-- White dot center -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 54,46 A 2.5,2.5 0 1 1 53.9,46 Z" />
+
+        <!-- 13. "ExploreID" BRAND TEXT IN WHITE & MINT GREEN -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 37,71.2 h 3 v 0.7 h -2.2 v 0.8 h 1.8 v 0.7 h -1.8 v 0.9 h 2.2 v 0.7 h -3 Z M 41,72.5 l 1.2,-1.5 h 0.9 l -1.6,2 l 1.6,2.2 h -0.9 l -1.2,-1.7 l -1.2,1.7 h -0.9 l 1.6,-2.2 l -1.6,-2 h 0.9 Z M 44.5,71.2 h 2.2 c 0.8,0 1.2,0.4 1.2,1.2 s -0.4,1.2 -1.2,1.2 h -1.4 v 1.6 h -0.8 Z M 45.3,71.9 v 1 h 1.4 c 0.4,0 0.6,-0.2 0.6,-0.5 s -0.2,-0.5 -0.6,-0.5 Z M 49.5,70.5 h 0.8 v 4.7 h -0.8 Z M 51.5,72.7 c 0,-1 0.6,-1.7 1.4,-1.7 s 1.4,0.7 1.4,1.7 s -0.6,1.7 -1.4,1.7 s -1.4,-0.7 -1.4,-1.7 Z M 52.3,72.7 c 0,0.6 0.3,1 0.6,1 s 0.6,-0.4 0.6,-1 s -0.3,-1 -0.6,-1 s -0.6,0.4 -0.6,1 Z M 55.5,71.2 h 2.2 c 0.6,0 1,0.3 1,0.9 c 0,0.5 -0.3,0.8 -0.8,0.9 l 1,1.4 h -0.9 l -0.9,-1.3 h -0.8 v 1.3 h -0.8 Z M 56.3,71.9 v 1 h 1.4 c 0.3,0 0.5,-0.2 0.5,-0.5 c 0,-0.3 -0.2,-0.5 -0.5,-0.5 Z M 59.5,71.2 h 3 v 0.7 h -2.2 v 0.8 h 1.8 v 0.7 h -1.8 v 0.9 h 2.2 v 0.7 h -3 Z" />
+        <path
+            android:fillColor="#A7F3D0"
+            android:pathData="M 64.5,71.2 h 0.8 v 4.0 h -0.8 Z M 66.5,71.2 h 1.8 c 1.2,0 2,0.8 2,2.0 s -0.8,2.0 -2,2.0 h -1.8 Z M 67.3,71.9 v 2.6 h 1 c 0.7,0 1.2,-0.4 1.2,-1.3 s -0.5,-1.3 -1.2,-1.3 Z" />
+
+        <!-- 14. SLOGAN EMBLEM (LEAVES) & SLOGAN MICRO-LINES -->
+        <path
+            android:fillColor="#A7F3D0"
+            android:pathData="M 54,82 Q 54,79 52,79 Q 53,81 54,82 Z M 54,82 Q 51,80 49,81 Q 52,82 54,82 Z M 54,82 Q 57,80 59,81 Q 56,82 54,82 Z" />
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="0.4"
+            android:strokeLineCap="round"
+            android:pathData="M 36,77.5 h 6 M 45,77.5 h 0.2 M 48,77.5 h 12 M 63,77.5 h 0.2 M 66,77.5 h 6" />
+
+    </group>
+
+</vector>

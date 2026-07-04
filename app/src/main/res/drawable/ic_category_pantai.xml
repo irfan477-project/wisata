@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Island / Ground -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M3,20 C8,18 16,18 21,20 C16,21 8,21 3,20 Z" />
+    <!-- Curved trunk -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M6,20 Q11,18 13,10 L15,10.5 Q13,18.5 7,21 Z" />
+    <!-- Fronds / Leaves -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M13,10 Q8,9 5,12 C8,11 11,10 13,10 Z" />
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M13,10 Q9,6 7,8 C9,7 11,8 13,10 Z" />
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M13,10 Q13,4 15,5 C14,7 14,9 13,10 Z" />
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M13,10 Q18,6 20,9 C17,9 15,9 13,10 Z" />
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M13,10 Q19,11 21,14 C18,12 15,11 13,10 Z" />
+</vector>

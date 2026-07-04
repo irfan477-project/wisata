@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Green & Palette as requested by user's uploaded instructions -->
+    <color name="primary">#2E7D32</color> <!-- Primary Green (#2E7D32) -->
+    <color name="primary_dark">#1B5E20</color> <!-- Dark Green (#1B5E20) -->
+    <color name="primary_light">#E8F5E9</color> <!-- Light Green (#E8F5E9) -->
+    <color name="primary_container">#E8F5E9</color> <!-- Light Green container -->
+    <color name="on_primary">#FFFFFF</color> <!-- White text on primary -->
+    <color name="on_primary_container">#1B5E20</color> <!-- Dark Green text on light container -->
+
+    <!-- Secondary Palette -->
+    <color name="secondary">#66BB6A</color> <!-- Secondary Green (#66BB6A) -->
+    <color name="secondary_container">#E8F5E9</color>
+    <color name="on_secondary">#FFFFFF</color>
+    
+    <!-- Neutral Colors -->
+    <color name="text_primary">#1B5E20</color> <!-- Text Primary (#1B5E20) -->
+    <color name="text_secondary">#607D8B</color> <!-- Text Secondary (#607D8B) -->
+    <color name="background">#F7FAF7</color> <!-- Background (#F7FAF7) -->
+    <color name="on_background">#1B5E20</color> <!-- Text Primary (#1B5E20) -->
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#1B5E20</color> <!-- Text Primary (#1B5E20) -->
+    <color name="surface_variant">#E8F5E9</color> <!-- Light Green (#E8F5E9) for cards background -->
+    <color name="on_surface_variant">#607D8B</color> <!-- Text Secondary (#607D8B) -->
+    <color name="outline">#CFD8DC</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent_gold">#FFD54F</color> <!-- Accent (#FFD54F) -->
+    <color name="error">#D32F2F</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray_dark">#607D8B</color> <!-- Text Secondary (#607D8B) -->
+    <color name="gray_light">#E0E0E0</color>
+
+    <!-- High Contrast Mode Colors (Used dynamically or via state) -->
+    <color name="hc_black">#000000</color>
+    <color name="hc_white">#FFFFFF</color>
+    <color name="hc_yellow">#FFFF00</color>
+
+    <!-- Pastel Category Backgrounds (Premium Theme) -->
+    <color name="cat_pantai_bg">#E0F2F1</color> <!-- Light teal/mint pastel -->
+    <color name="cat_gunung_bg">#E0F7FA</color> <!-- Light cyan/mint pastel -->
+    <color name="cat_museum_bg">#FFF3E0</color> <!-- Light orange/beige pastel -->
+    <color name="cat_taman_bg">#E8F5E9</color> <!-- Light green pastel -->
+    <color name="cat_air_terjun_bg">#E1F5FE</color> <!-- Light sky blue pastel -->
+    <color name="cat_camping_bg">#F1F8E9</color> <!-- Light yellowish green pastel -->
+</resources>

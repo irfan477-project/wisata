@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">ExploreID - Aplikasi Informasi Wisata</string>
+    <string name="title_home">Home</string>
+    <string name="title_katalog">Katalog</string>
+    <string name="title_catatan">Catatan</string>
+    <string name="title_profil">Profil</string>
+    <string name="title_calculator">Kalkulator</string>
+    <string name="title_compass">Kompas</string>
+
+    <!-- Welcome / Splash -->
+    <string name="welcome_to_exploreid">Selamat Datang di ExploreID</string>
+    <string name="explore_tagline">Jelajahi Keindahan Wisata Nusantara</string>
+
+    <!-- Login / Register -->
+    <string name="label_email">Alamat Email</string>
+    <string name="label_password">Kata Sandi</string>
+    <string name="label_confirm_password">Konfirmasi Kata Sandi</string>
+    <string name="label_nama_lengkap">Nama Lengkap</string>
+    <string name="remember_me">Ingat Saya (Remember Me)</string>
+    <string name="btn_login">Masuk (Login)</string>
+    <string name="btn_register">Daftar (Register)</string>
+    <string name="no_account">Belum punya akun? Daftar disini</string>
+    <string name="have_account">Sudah punya akun? Masuk disini</string>
+    
+    <!-- Errors / Validation -->
+    <string name="err_empty_name">Nama lengkap tidak boleh kosong</string>
+    <string name="err_empty_email">Email tidak boleh kosong</string>
+    <string name="err_invalid_email">Format email tidak valid</string>
+    <string name="err_empty_password">Kata sandi tidak boleh kosong</string>
+    <string name="err_password_short">Kata sandi minimal 6 karakter</string>
+    <string name="err_password_mismatch">Konfirmasi kata sandi tidak cocok</string>
+    <string name="err_auth_failed">Autentikasi gagal. Silakan coba lagi.</string>
+    <string name="msg_login_success">Login berhasil!</string>
+    <string name="msg_register_success">Registrasi berhasil! Silakan masuk.</string>
+    <string name="msg_loading">Mohon tunggu...</string>
+
+    <!-- Dashboard Home -->
+    <string name="search_hint">Cari tempat wisata indah...</string>
+    <string name="category_pantai">Pantai</string>
+    <string name="category_gunung">Gunung</string>
+    <string name="category_museum">Museum</string>
+    <string name="category_taman">Taman</string>
+    <string name="category_air_terjun">Air Terjun</string>
+    <string name="category_camping">Camping</string>
+    <string name="section_populer">Wisata Populer</string>
+    <string name="section_banner">Promo &amp; Destinasi Impian</string>
+
+    <!-- Katalog -->
+    <string name="rating_format">★ %1$.1f</string>
+    <string name="ticket_price_format">Harga: Rp %1$,d</string>
+    <string name="operating_hours_format">Jam: %1$s</string>
+    
+    <!-- Detail Wisata -->
+    <string name="label_alamat">Lokasi / Alamat</string>
+    <string name="label_deskripsi">Deskripsi</string>
+    <string name="label_jam_operasional">Jam Operasional</string>
+    <string name="label_harga_tiket">Harga Tiket Masuk</string>
+    <string name="label_fasilitas">Fasilitas</string>
+    <string name="btn_website">Kunjungi Website Resmi</string>
+    <string name="btn_telepon">Hubungi Telepon Resmi</string>
+    <string name="btn_maps">Lihat Google Maps</string>
+    <string name="btn_favorit">Simpan Favorit</string>
+    <string name="btn_bagikan">Bagikan Wisata</string>
+    <string name="tts_speaking">Sedang membacakan deskripsi...</string>
+    <string name="tts_stopped">Pembacaan deskripsi dihentikan.</string>
+    <string name="tts_read">Bacakan Deskripsi (Text-to-Speech)</string>
+    <string name="voice_search_speak">Silakan berbicara sekarang...</string>
+
+    <!-- Catatan Perjalanan -->
+    <string name="title_catatan_perjalanan">Catatan Perjalanan</string>
+    <string name="hint_cari_catatan">Cari catatan perjalanan...</string>
+    <string name="label_judul_catatan">Judul Catatan</string>
+    <string name="label_isi_catatan">Konten / Cerita Perjalanan</string>
+    <string name="label_lokasi_catatan">Nama Tempat / Lokasi</string>
+    <string name="btn_tambah_catatan">Tambah Catatan Baru</string>
+    <string name="btn_simpan_catatan">Simpan Catatan</string>
+    <string name="btn_hapus_catatan">Hapus Catatan</string>
+    <string name="msg_catatan_disimpan">Catatan berhasil disimpan!</string>
+    <string name="msg_catatan_dihapus">Catatan berhasil dihapus!</string>
+    <string name="err_empty_title">Judul tidak boleh kosong</string>
+    <string name="err_empty_content">Isi catatan tidak boleh kosong</string>
+
+    <!-- Kalkulator Budget -->
+    <string name="budget_calculator">Kalkulator Budget Wisata</string>
+    <string name="label_transportasi">Biaya Transportasi (Rp)</string>
+    <string name="label_hotel">Biaya Hotel / Penginapan (Rp)</string>
+    <string name="label_makan">Biaya Makan &amp; Minum (Rp)</string>
+    <string name="label_tiket">Biaya Tiket Wisata (Rp)</string>
+    <string name="label_lain_lain">Biaya Lain-lain (Rp)</string>
+    <string name="btn_hitung_budget">Hitung Total Budget</string>
+    <string name="total_budget_format">Total Budget: Rp %1$,d</string>
+
+    <!-- Kompas Digital -->
+    <string name="compass_title">Kompas Digital Wisata</string>
+    <string name="compass_sub">Gunakan sensor arah untuk membantu petualangan Anda</string>
+    <string name="compass_north_format">Arah Utara: %1$d°</string>
+
+    <!-- Profil -->
+    <string name="btn_logout">Keluar Akun (Logout)</string>
+    <string name="accessibility_settings">Pengaturan Aksesibilitas</string>
+    <string name="font_size_setting">Ukuran Teks Aplikasi</string>
+    <string name="high_contrast_setting">Mode Kontras Tinggi (High Contrast)</string>
+    <string name="dark_mode_setting">Mode Gelap (Dark Mode)</string>
+
+    <!-- Description for Accessibility -->
+    <string name="desc_app_logo">Logo Utama ExploreID</string>
+    <string name="desc_banner_wisata">Banner Promosi Wisata Indonesia</string>
+    <string name="desc_wisata_image">Foto Keindahan Wisata</string>
+    <string name="desc_favorit">Tombol Simpan Favorit</string>
+    <string name="desc_share">Tombol Bagikan Wisata</string>
+    <string name="desc_voice_search">Tombol Pencarian Suara</string>
+    <string name="desc_compass_rose">Mawar Kompas Digital</string>
+</resources>

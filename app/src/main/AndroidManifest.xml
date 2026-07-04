@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="id.irfanmaulana.wisata">
+
+    <!-- Permissions required for network access (Firestore, Maps, Glide, WebView) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    
+    <!-- Dangerous Permission for Voice Search (Requested dynamically) -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- Queries declared for SpeechRecognizer services in API 30+ -->
+    <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="34">
+
+        <!-- SPLASH SCREEN ACTIVITY (LAUNCHER) -->
+        <activity
+            android:name="id.irfanmaulana.wisata.activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.MyApplication">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- LOGIN SCREEN ACTIVITY -->
+        <activity
+            android:name="id.irfanmaulana.wisata.activities.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- REGISTER SCREEN ACTIVITY -->
+        <activity
+            android:name="id.irfanmaulana.wisata.activities.RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- MAIN DASHBOARD -->
+        <activity
+            android:name="id.irfanmaulana.wisata.activities.DashboardActivity"
+            android:exported="false" />
+
+        <!-- WISATA DETAIL VIEW -->
+        <activity
+            android:name="id.irfanmaulana.wisata.activities.DetailWisataActivity"
+            android:exported="false" />
+
+        <!-- BROWSING WEBVIEW PORTAL -->
+        <activity
+            android:name="id.irfanmaulana.wisata.activities.WebViewActivity"
+            android:exported="false" />
+
+        <!-- DIGITAL COMPASS SENSOR -->
+        <activity
+            android:name="id.irfanmaulana.wisata.activities.CompassActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
